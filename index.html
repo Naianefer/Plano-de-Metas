@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Planejamento de Metas</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="alvo.png" type="image/x-icon">
+  
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">NF</div>
+        <div>
+          <h1>Planejamento de Metas</h1>
+          <p class="subtitle">Organize metas, acompanhe progresso e prazos</p>
+        </div>
+      </div>
+      <div class="header-actions">
+     
+        <button id="clearBtn" class="btn ghost">Limpar tudo</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel form-panel">
+        <h2>Adicionar nova meta</h2>
+        <form id="form-meta" class="form-grid" autocomplete="off">
+          <input id="titulo" type="text" placeholder="Ex: Aprender inglês" required />
+          <select id="categoria" required>
+            <option value="">Categoria</option>
+            <option value="Pessoal">Pessoal</option>
+            <option value="Profissional">Profissional</option>
+            <option value="Financeira">Financeira</option>
+            <option value="Aprendizado">Aprendizado</option>
+          </select>
+          <select id="prioridade">
+            <option value="">Prioridade</option>
+            <option value="Alta">Alta</option>
+            <option value="Média">Média</option>
+            <option value="Baixa">Baixa</option>
+          </select>
+          <select id="semestre">
+            <option value="">Prazo (Semestre)</option>
+            <option value="1º Semestre">1º Semestre</option>
+            <option value="2º Semestre">2º Semestre</option>
+          </select>
+
+          <input id="dataConclusao" type="date" />
+          <input id="observacao" type="text" placeholder="Observação (opcional)" />
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Adicionar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel list-panel">
+        <div class="list-header">
+          <h2>Minhas metas</h2>
+          <div class="filters">
+            <input id="buscar" type="search" placeholder="Pesquisar..." />
+            <select id="filtro-categoria">
+              <option value="">Todas categorias</option>
+              <option value="Pessoal">Pessoal</option>
+              <option value="Profissional">Profissional</option>
+              <option value="Financeira">Financeira</option>
+              <option value="Aprendizado">Aprendizado</option>
+            </select>
+            <select id="filtro-semestre">
+              <option value="">Todos semestres</option>
+              <option value="1º Semestre">1º Semestre</option>
+              <option value="2º Semestre">2º Semestre</option>
+            </select>
+            <select id="sortBy">
+              <option value="created">Mais recentes</option>
+              <option value="priority">Prioridade</option>
+              <option value="progress">Progresso</option>
+            </select>
+          </div>
+        </div>
+
+        <ul id="metas-lista" class="metas-list"></ul>
+        <div id="empty" class="empty">Nenhuma meta — adicione a primeira ✨</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Feito por Naiane — Gerencie seu ano com foco ✨</small>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
